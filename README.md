@@ -20,8 +20,8 @@ A Flutter app that shows a list of restaurants from the Dicoding Restaurant API.
 Prerequisites: Flutter 2, because this project does not use null safety yet.
 
 ```bash
-git clone https://github.com/rifkihariyanto25/Flutter_API_Film.git
-cd Flutter_API_Film
+git clone https://github.com/rifkihariyanto25/flutter-restaurant-list.git
+cd flutter-restaurant-list
 flutter pub get
 flutter run
 ```
