@@ -1,16 +1,31 @@
-# ptsganjil202112rpl1rifki29
+# Daftar Restoran Flutter
 
-A new Flutter project.
+Aplikasi Flutter yang menampilkan daftar restoran dari Dicoding Restaurant API. Proyek ini merupakan latihan pengambilan data JSON dari REST API.
 
-## Getting Started
+## Fitur
 
-This project is a starting point for a Flutter application.
+- Splash screen
+- Daftar restoran dari API
+- Halaman detail restoran
+- Penyimpanan cache gambar
 
-A few resources to get you started if this is your first Flutter project:
+## Teknologi
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+- Flutter (Dart SDK 2.7 sampai sebelum 3.0)
+- `http`
+- `cached_network_image`
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara Menjalankan
+
+Prasyarat: Flutter versi 2 karena proyek ini belum menggunakan null safety.
+
+```bash
+git clone https://github.com/rifkihariyanto25/Flutter_API_Film.git
+cd Flutter_API_Film
+flutter pub get
+flutter run
+```
+
+## Catatan
+
+- Nama repositori dan kelas memakai kata "Film", tetapi data yang ditampilkan adalah data restoran.
